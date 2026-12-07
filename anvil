@@ -1,1 +1,2 @@
 59ba342e2fa2c40cb863d02c08f7af1628e2e761
+forge create Token --private-key $PK --broadcast --constructor-args Token TKN
